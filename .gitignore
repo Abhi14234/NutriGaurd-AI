@@ -1,0 +1,12 @@
+# Environment secrets
+.env
+
+# Python build and cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Streamlit config files
+.streamlit/
